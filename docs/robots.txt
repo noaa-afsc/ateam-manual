@@ -1,1 +1,0 @@
-Sitemap: https://noaa-afsc.github.io/ateam-manual/sitemap.xml
