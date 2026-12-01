@@ -69,9 +69,9 @@
 
 | Task                                           | *Jan* | *Feb* | *Mar* | *1st week April* | *2nd week April* | *3rd week April* | *4th week April* | *1st week May* | *2nd week May*   | *3rd week May*   |
 | -------------------------------------------------- | ------- | ------- | ------- | ---------------- | ---------------- | ---------------- | ---------------- | ----------------- | ------------------- |----|
-| Convene FMA-only Kick off meeting                  | X       |         |         |                  |                  |                  |                  |                   |                     |
+| Convene FMA-only Kick off meeting                  | X (early)       |         |         |                  |                  |                  |                  |                   |                     |
 | Request EM Budget info from PSFMC                  | X       |         |         |                  |                  |                  |                  |                   |                     |
-| Convene FMA-AKRO Kick-off meeting                  |         | X       |         |                  |                  |                  |                  |                   |                     |
+| Convene Full Team Kick-off meeting                  |X (late)         |        |         |                  |                  |                  |                  |                   |                     |
 | EM Review Deadline for PSFMC                  |       |         |Mar 1         |                  |                  |                  |                  |                   |                     |
 | FMA Data Finalized                  |       |         |1st week         |                  |                  |                  |                  |                   |                     |
 | Bi-weekly Meetings                                 |         | X       | X       |X                  |X                  |X                  |X                  |X                   |X                     |X
